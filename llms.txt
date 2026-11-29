@@ -12,6 +12,10 @@ Tom's work is documented at the sources below; this page only introduces him.
 - [kaphtor](https://github.com/plasma-ai/kaphtor): the open record of the decipherment—each reading beside its evidence, tier and rivals
 - [Ya Diktu: Grammar of the Minoan Peak Sanctuary Libation Formula](https://www.minoanmystery.org/linear-a/ya-diktu-grammar-tom-di-mino.pdf): the published grammar (PDF)
 
+## Talks
+
+- [Directing Claude Code to Decipher an Ancient “Undecipherable” Script](https://talk.knossot.org/): Tom's talk at the Hudson Valley Future Summit, SUNY New Paltz, 6 November 2026—how Claude Code helped read Linear A, with every reading set beside its evidence. Its own index is https://talk.knossot.org/llms.txt; the slides as plain text are at https://talk.knossot.org/slides/
+
 ## Essays on this site
 
 - [Cognitive Designing: A.I. that have souls](https://www.tomdimino.com/Cognitive-Designing-AI-LLMs.pdf): how he programs LLMs at the API level, in Python and TypeScript, to be more human, internalize fragments of their users and dream about themselves (15 pages, PDF)

@@ -4,6 +4,7 @@
     <meta charset='utf-8'>
 
 <!-- The Person's name, url, image, identifier and sameAs mirror src/data/entity.ts in minoanmystery-astro: change both together. -->
+<!-- The deck and its event mirror the JSON-LD on talk.knossot.org (deploy/pages/finalize.py in the New Paltz deck repo): change both together. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -13,7 +14,7 @@
       "@id": "https://www.tomdimino.com/#profilepage",
       "url": "https://www.tomdimino.com/",
       "name": "Tom di Mino",
-      "dateModified": "2026-11-08T20:31:25-05:00",
+      "dateModified": "2026-11-28T23:28:50-05:00",
       "isPartOf": { "@id": "https://www.tomdimino.com/#website" },
       "mainEntity": {
         "@type": "Person",
@@ -39,6 +40,43 @@
       "name": "Tom di Mino",
       "url": "https://www.tomdimino.com/",
       "author": { "@id": "https://www.minoanmystery.org/#person" }
+    },
+    {
+      "@type": "PresentationDigitalDocument",
+      "@id": "https://talk.knossot.org/#deck",
+      "name": "Directing Claude Code to Decipher an Ancient “Undecipherable” Script",
+      "description": "Tom di Mino at the Hudson Valley Future Summit, SUNY New Paltz, 6 November 2026: how Claude Code helped read Linear A, the script of Minoan Crete, with every reading set beside its evidence.",
+      "url": "https://talk.knossot.org/",
+      "image": "https://talk.knossot.org/og-card.jpg",
+      "thumbnailUrl": "https://talk.knossot.org/og-card.jpg",
+      "author": { "@id": "https://www.minoanmystery.org/#person" },
+      "datePublished": "2026-11-06",
+      "inLanguage": "en",
+      "about": [
+        { "@type": "Thing", "name": "Linear A", "sameAs": "https://en.wikipedia.org/wiki/Linear_A" },
+        { "@type": "Thing", "name": "Minoan language", "sameAs": "https://en.wikipedia.org/wiki/Minoan_language" }
+      ],
+      "recordedAt": {
+        "@type": "Event",
+        "@id": "https://talk.knossot.org/#event",
+        "name": "Hudson Valley Future Summit 2026",
+        "startDate": "2026-11-06",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {
+          "@type": "Place",
+          "name": "Student Union Building, SUNY New Paltz",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1 Hawk Drive",
+            "addressLocality": "New Paltz",
+            "addressRegion": "NY",
+            "postalCode": "12561",
+            "addressCountry": "US"
+          }
+        },
+        "performer": { "@id": "https://www.minoanmystery.org/#person" }
+      }
     }
   ]
 }
